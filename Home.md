@@ -1,9 +1,11 @@
-* :mag_right: [Analyse](https://github.com/D-spacezero/ROCKET-PAGE/wiki/Analyse)
+# Bekijk hier alle stappen van het project in de Development-lifecycle!
 
-* :clipboard: [Ontwerpen](https://github.com/D-spacezero/ROCKET-PAGE/wiki/Ontwerpen)
+## :mag_right: [Analyse](https://github.com/D-spacezero/ROCKET-PAGE/wiki/Analyse)
 
-* :wrench: [Bouwen](https://github.com/D-spacezero/ROCKET-PAGE/wiki/Bouwen)
+## :clipboard: [Ontwerpen](https://github.com/D-spacezero/ROCKET-PAGE/wiki/Ontwerpen)
 
-* :interrobang: [Testen](https://github.com/D-spacezero/ROCKET-PAGE/wiki/Testen)
+## :wrench: [Bouwen](https://github.com/D-spacezero/ROCKET-PAGE/wiki/Bouwen)
 
-* :gem: [Integreren](https://github.com/D-spacezero/ROCKET-PAGE/wiki/Integreren)
+## :interrobang: [Testen](https://github.com/D-spacezero/ROCKET-PAGE/wiki/Testen)
+
+## :gem: [Integreren](https://github.com/D-spacezero/ROCKET-PAGE/wiki/Integreren)
