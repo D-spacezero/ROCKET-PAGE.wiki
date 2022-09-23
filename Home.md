@@ -1,4 +1,4 @@
-# Bekijk alle stappen van het project in de Development-lifecycle!
+# Bekijk hieronder alle stappen van het project in de Development-lifecycle! En bekijk hoe het is aangepakt.
 
 ## :mag_right: [Analyse](https://github.com/D-spacezero/ROCKET-PAGE/wiki/Analyse)
 
