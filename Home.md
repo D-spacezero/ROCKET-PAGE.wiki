@@ -2,7 +2,7 @@
 
 * :clipboard: [Ontwerpen](https://github.com/D-spacezero/ROCKET-PAGE/wiki/Ontwerpen)
 
-* :wrench: Bouwen
+* :wrench: [Bouwen](https://github.com/D-spacezero/ROCKET-PAGE/wiki/Bouwen)
 
 * :interrobang: Testen
 
