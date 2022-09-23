@@ -1,1 +1,5 @@
-d
+“Dit alles gaat via Github Desktop. Met Github desktop kunnen we de code die we uploaden steeds weer uploaden “pushen” en downloaden “pullen”. Elke keer als je nieuwe code heb geschreven of veranderingen hebt aangebracht moet je deze weer Pushen. Tijdens dit process kan je zien wat voor impact dit zal hebben op de bron code. Je kan zien welke regels code zijn veranderd in aanzicht tot daarvoor.” 
+
+Github. Iets compleet nieuws voor velen waaronder mijzelf. Het heeft niet de meest gebruiksvriendelijke interface ter wereld maar als snel zie ik hoe handig en “mooi” dit systeem eigelijk werk. Je hebt een prachtige manier om elke project te documenteren, aan te passen en te delen. Zeker in team verband is het super. Je kan precies zien wie wat wanneer heeft aangepast. Oude versies van documenten op halen (indien tussendoor geüpload natuurlijk). Github moeten we gaan zien als ons nieuwe “CV”. Gedurende deze opleidingen zullen al onze projecten hierop komen. 
+
+Voor toekomstige werkgevers is dit ideaal. Ze kunnen zo precies zien wat jij gemaakt heb. Maar belangrijker misschien nog wel HOE. We documenteren alles in de wiki. Dit is verplicht. Net zoals je dit nu leest zullen hun ook alle stappen in het project process kunnen zien en lezen. Zo leren ze je werkwijze kennen en hoe jij projecten aanpakt. Dit soort informatie is heel kostbaar.
