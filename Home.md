@@ -4,6 +4,6 @@
 
 * :wrench: [Bouwen](https://github.com/D-spacezero/ROCKET-PAGE/wiki/Bouwen)
 
-* :interrobang: Testen
+* :interrobang: [Testen](https://github.com/D-spacezero/ROCKET-PAGE/wiki/Testen)
 
 * :gem: Integreren
