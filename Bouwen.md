@@ -1,1 +1,5 @@
-d
+Het bouw proces was zeker een uitdaging. Niet alleen omdat we met nieuwe functionaliteiten werken. Maar ook omdat je je opeens met 6 man stort op het uit coderen van 1 en dezelfde pagina. Dit word al gauw heel verwarrend. We probeerden zou duidelijk mogelijk de taken te verdelen.
+
+Tijdens het bouwen van de squad page maakte we gebruik van Github. Github zal de komende 2 jaar gebruikt worden voor vrijwel al onze projecten. Alles wat we maken en doen staat op GitHub en is open source. Je kan zo meekijken met je meestudenten en docenten. Via GitHub hebben we de opties om direct en gezamenlijk veranderingen aan te brengen aan de code. 
+
+Dit alles gaat via Github Desktop. Met Github desktop kunnen we de code die we uploaden steeds weer uploaden “pushen” en downloaden “pullen”. Elke keer als je nieuwe code heb geschreven of veranderingen hebt aangebracht moet je deze weer Pushen. Tijdens dit process kan je zien wat voor impact dit zal hebben op de bron code. Je kan zien welke regels code zijn veranderd in aanzicht tot daarvoor. Belangrijk is ook te communiceren wie wat en wanneer gaat pushen. Dit om verwarring te voorkomen. Wanneer jij nog werkt met code die een anders heeft aangepast, geoptimaliseerd of misschien wel verwijderd. Voorkom dus dat de boel stukgaat.
