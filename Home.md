@@ -1,4 +1,4 @@
-* :mag_right: Analyse
+* :mag_right: [Analyse](https://github.com/D-spacezero/ROCKET-PAGE/wiki/Analyse)
 
 * :clipboard: Ontwerpen
 
