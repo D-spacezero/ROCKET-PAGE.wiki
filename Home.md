@@ -1,6 +1,6 @@
 * :mag_right: [Analyse](https://github.com/D-spacezero/ROCKET-PAGE/wiki/Analyse)
 
-* :clipboard: Ontwerpen
+* :clipboard: [Ontwerpen](https://github.com/D-spacezero/ROCKET-PAGE/wiki/Ontwerpen)
 
 * :wrench: Bouwen
 
