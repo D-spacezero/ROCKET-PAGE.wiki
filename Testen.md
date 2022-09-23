@@ -1,1 +1,1 @@
-d
+Zoals ik tijdens het bouw proces al aangaf word de code continue door alles en iedereen aangepast. Daarom is het belangrijk na iedereen push en pull te kijken of alles nog werkt en niet in de soep gelopen is. Voordat je iets upload check je natuurlijk altijd offline waar je mee bezig bent maar dit spreek voor zich. Niemand codeert aan een stuk door uit zijn hoofd zonder te kijken wat er gebeurt of hoe dit eruit zien.
